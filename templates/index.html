@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>ЮрАгент — Банкротство физических лиц</title>
+	<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+	<header class="container">
+		<h1>ЮрАгент</h1>
+		<p class="subtitle">Первичная консультация по банкротству граждан (РФ)</p>
+	</header>
+
+	<main class="container grid">
+		<section class="card">
+			<h2>Онлайн‑консультация</h2>
+			<div id="chat" class="chat">
+				<div id="messages" class="messages"></div>
+				<form id="chat-form" class="chat-form">
+					<input id="user-input" type="text" placeholder="Опишите вашу ситуацию или задайте вопрос…" required />
+					<button type="submit">Отправить</button>
+				</form>
+			</div>
+		</section>
+
+		<section class="card">
+			<h2>Свяжитесь с нами</h2>
+			<form method="post" action="/contact" class="stack">
+				<label>
+					<span>Имя</span>
+					<input name="name" type="text" required />
+				</label>
+				<label>
+					<span>Телефон</span>
+					<input name="phone" type="tel" placeholder="+7" />
+				</label>
+				<label>
+					<span>Email</span>
+					<input name="email" type="email" placeholder="you@example.com" />
+				</label>
+				<label>
+					<span>Комментарий</span>
+					<textarea name="comment" rows="3" placeholder="Удобное время для связи, город, доп. детали…"></textarea>
+				</label>
+				<button type="submit">Отправить заявку</button>
+			</form>
+		</section>
+	</main>
+
+	<footer class="container footnote">
+		<p>
+			Информация на сайте носит общий справочный характер и не является юридической консультацией.
+			Решения принимаются на основании ваших документов и норм 127‑ФЗ после анализа специалистом.
+		</p>
+	</footer>
+
+	<script src="/static/app.js"></script>
+</body>
+</html>
